@@ -1,0 +1,487 @@
+[
+    {
+        "name": "Втеча з Шоушенка",
+        "description": "Ув'язнений Енді Дюфрейн, засуджений за злочин, якого він не скоював, знаходить надію й дружбу у в'язниці Шоушенк.",
+        "rating": 9.3,
+        "genre": "Drama",
+        "actors": [
+            "Тім Роббінс",
+            "Морган Фрімен"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/8/81/ShawshankRedemptionMoviePoster.jpg"
+    },
+    {
+        "name": "Форрест Гамп",
+        "description": "Історія чоловіка з обмеженими розумовими здібностями, який випадково стає частиною ключових моментів американської історії.",
+        "rating": 8.8,
+        "genre": "Drama",
+        "actors": [
+            "Том Генкс",
+            "Робін Райт"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/6/67/Forrest_Gump_poster.jpg"
+    },
+    {
+        "name": "Міцний горішок",
+        "description": "Офіцер Джон МакКлейн бореться з терористами в хмарочосі у Лос-Анджелесі.",
+        "rating": 8.2,
+        "genre": "Action",
+        "actors": [
+            "Брюс Вілліс",
+            "Алан Рікман"
+        ],
+        "poster": "https://tse2.mm.bing.net/th/id/OIP.5gAmp4ps_VFlYl7yO2isIwHaKc?rs=1&pid=ImgDetMain"
+    },
+    {
+        "name": "Безславні виродки",
+        "description": "Група американських солдатів планує вбивство нацистських лідерів у Франції під час Другої світової війни.",
+        "rating": 8.3,
+        "genre": "War",
+        "actors": [
+            "Бред Пітт",
+            "Крістоф Вальц"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/c/c3/Inglourious_Basterds_poster.jpg"
+    },
+    {
+        "name": "Закляття",
+        "description": "Демонологи допомагають родині, яку переслідує надприродна сила в будинку на фермі.",
+        "rating": 7.5,
+        "genre": "Horror",
+        "actors": [
+            "Віра Фарміга",
+            "Патрік Вілсон"
+        ],
+        "poster": "https://uaserials.pro/posters/2758.webp"
+    },
+    {
+        "name": "Астрал",
+        "description": "Молода родина з'ясовує, що темні сили хочуть захопити тіло їхнього сина.",
+        "rating": 6.8,
+        "genre": "Horror",
+        "actors": [
+            "Патрік Вілсон",
+            "Роуз Бірн"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/2/2d/Insidious_poster.jpg"
+    },
+    {
+        "name": "Матриця",
+        "description": "Хакер Нео відкриває, що реальність — це симуляція, і приєднується до повстанців.",
+        "rating": 8.7,
+        "genre": "Sci-Fi",
+        "actors": [
+            "Кіану Рівз",
+            "Лоуренс Фішборн"
+        ],
+        "poster": "https://kinoukr.com/uploads/posts/2020-05/1589634667_poster.jpg"
+    },
+    {
+        "name": "Друзi",
+        "description": "Шестеро друзів з Нью-Йорка проходять через життєві труднощі і комічні ситуації.",
+        "rating": 8.9,
+        "genre": "Comedy",
+        "actors": [
+            "Дженніфер Еністон",
+            "Кортні Кокс",
+            "Метт Леблан"
+        ],
+        "poster": "https://wallpapercave.com/wp/wp3900728.jpg"
+    },
+    {
+        "name": "Брюс Всемогутній",
+        "description": "Репортер отримує силу Бога на один тиждень і вчиться цінувати життя.",
+        "rating": 6.8,
+        "genre": "Comedy",
+        "actors": [
+            "Джим Керрі",
+            "Дженніфер Еністон"
+        ],
+        "poster": "https://uaserials.pro/posters/2502.jpg"
+    },
+    {
+        "name": "Dexter",
+        "description": "Декстер Морган — експерт з крові у поліції Маямі, який веде подвійне життя як серійний вбивця, що вбиває лише злочинців.",
+        "rating": 8.6,
+        "genre": "Crime Thriller",
+        "actors": [
+            "Майкл С. Холл",
+            "Дженніфер Карпентер"
+        ],
+        "poster": "https://serialno.tv/uploads/posts/2020-01/1579115079_poster.jpg"
+    },
+    {
+        "name": "Mr. Robot",
+        "description": "Хакер-одинак з соціальною тривожністю вербується в анархо-групу для боротьби проти корпорацій.",
+        "rating": 8.5,
+        "genre": "Psychological Thriller",
+        "actors": [
+            "Рамі Малек",
+            "Крістіан Слейтер"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/4/4f/Mr._Robot_season_1_poster.jpg"
+    },
+    {
+        "name": "Ганнібал",
+        "description": "Доктор Ганнібал Лектер знову з’являється на горизонті, втягуючи агентку ФБР Кларісу Старлінг у смертельну гру.",
+        "rating": 6.8,
+        "genre": "Thriller",
+        "actors": [
+            "Ентоні Гопкінс",
+            "Джуліанна Мур",
+            "Ґері Олдман"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/5/5c/Hannibal_poster.jpg"
+    },
+    {
+        "name": "Американьский психопат",
+        "description": "Патрік Бейтмен — успішний бізнесмен на Уолл-стріт, який веде подвійне життя як психопат-убивця.",
+        "rating": 7.6,
+        "genre": "Psychological Thriller",
+        "actors": [
+            "Крістіан Бейл",
+            "Віллем Дефо"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/6/63/American_Psycho.png"
+    },
+    {
+        "name": "Таксист",
+        "description": "Психічно нестабільний ветеран В'єтнаму працює таксистом у Нью-Йорку. Він бачить лише бруд і занепад навколо та вирішує очистити місто від 'сміття'.",
+        "rating": 8.3,
+        "genre": "Neo-noir psychological drama",
+        "actors": [
+            "Роберт Де Ніро",
+            "Джоді Фостер",
+            "Сібіл Шеперд"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/b/b6/Taxi_Driver_%281976_film_poster%29.jpg"
+    },
+    {
+        "name": "Донні Дарко",
+        "description": "Підліток Донні стикається з загадковим кроликом на ім'я Франк, який передбачає кінець світу, що змінює його життя назавжди.",
+        "rating": 8.0,
+        "genre": "Sci-Fi",
+        "actors": [
+            "Джейк Джилленхол",
+            "Джина Герлінг"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/Donnie_Darko_poster.jpg"
+    },
+    {
+        "name": "Зодіак",
+        "description": "Детективи й журналісти полюють на серійного вбивцю Zodiac, який тероризував Сан-Франциско у 1960-х і 1970-х роках.",
+        "rating": 7.7,
+        "genre": "Crime",
+        "actors": [
+            "Джейк Джилленхол",
+            "Маркус Реймонд",
+            "Роберт Дауні-мол."
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/7/7b/Zodiac_filmposter.jpg"
+    },
+    {
+        "name": "Містер Бін",
+        "description": "Комедійний серіал про дивакуватого чоловіка містера Біна, який потрапляє у кумедні ситуації без слів і з мінімальними діалогами.",
+        "rating": 7.5,
+        "genre": "Comedy",
+        "actors": [
+            "Роуен Аткінсон"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/Mrbeanfilmposter.jpg"
+    },
+    {
+        "name": "Темний лицар",
+        "description": "Бетмен стикається зі своїм найскладнішим супротивником — Джокером, який сіє хаос у Ґотемі.",
+        "rating": 9.0,
+        "genre": "Action, Crime, Drama",
+        "actors": [
+            "Christian Bale",
+            "Heath Ledger",
+            "Aaron Eckhart"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/8/8a/Dark_Knight.jpg"
+    },
+    {
+        "name": "Дедпул",
+        "description": "Колишній спецпризначенець, а тепер найманець, потрапляє під експеримент, який наділяє його прискореним відновленням і глузливим почуттям гумору.",
+        "rating": 8.0,
+        "genre": "Action, Comedy",
+        "actors": [
+            "Ryan Reynolds",
+            "Morena Baccarin"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/4/46/Deadpool_poster.jpg"
+    },
+    {
+        "name": "Похмілля у Вегасі",
+        "description": "Троє друзів після дикої холостяцької вечірки у Лас-Вегасі прокидаються без жодних спогадів і намагаються відшукати свого пропалого товариша.",
+        "rating": 7.7,
+        "genre": "Comedy",
+        "actors": [
+            "Bradley Cooper",
+            "Ed Helms",
+            "Zach Galifianakis"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/b/b9/Hangoverposter09.jpg"
+    },
+    {
+        "name": "Термінатор 2: Судний день",
+        "description": "Кіборг з майбутнього повертається, щоб захистити юного Джона Коннора від вбивчого робота.",
+        "rating": 8.5,
+        "genre": "Action, Sci-Fi",
+        "actors": [
+            "Арнольд Шварценеггер",
+            "Лінда Гамільтон"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/7/7e/T2poster.jpg"
+    },
+    {
+        "name": "Джон Уік",
+        "description": "Колишній найманий вбивця повертається у гру, щоб помститися за смерть свого улюбленого пса.",
+        "rating": 7.4,
+        "genre": "Crime, Thriller",
+        "actors": [
+            "Кіану Рівз",
+            "Майкл Ніквіст"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/9/98/John_Wick_TeaserPoster.jpg"
+    },
+    {
+        "name": "Залізна людина",
+        "description": "Багатий винахідник Тоні Старк створює броньований костюм, щоб стати героєм і врятувати світ.",
+        "rating": 7.9,
+        "genre": "Sci-Fi",
+        "actors": [
+            "Роберт Дауні-молодший",
+            "Ґвінет Пелтроу"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/7/7e/Iron_Man_poster.jpg"
+    },
+    {
+        "name": "Кінг Конг",
+        "description": "Група дослідників знаходить величезну горилу на віддаленому острові і потрапляє у низку небезпечних пригод.",
+        "rating": 7.2,
+        "genre": "Action,Drama",
+        "actors": [
+            "Наомі Уоттс",
+            "Джек Блек"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/King_Kong_poster.jpg"
+    },
+    {
+        "name": "Інтерстеллар",
+        "description": "Група дослідників подорожує через космічну тріщину у пошуках нової домівки для людства.",
+        "rating": 8.6,
+        "genre": "Adventure, Drama, Sci-Fi",
+        "actors": [
+            "Меттью Макконахі",
+            "Енн Хетеуей"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg"
+    },
+    {
+        "name": "Джокер",
+        "description": "Історія походження одного з найвідоміших злочинців Ґотема — Джокера.",
+        "rating": 8.5,
+        "genre": "Crime, Drama, Thriller",
+        "actors": [
+            "Хоакін Фенікс",
+            "Роберт Де Ніро"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/e/e1/Joker_%282019_film%29_poster.jpg"
+    },
+    {
+        "name": "Бійцівський клуб",
+        "description": "Чоловік, розчарований у житті, створює підпільний клуб бійців для звільнення від монотонності.",
+        "rating": 8.8,
+        "genre": "Drama",
+        "actors": [
+            "Едвард Нортон",
+            "Бред Пітт"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/f/fc/Fight_Club_poster.jpg"
+    },
+    {
+        "name": "Люпен",
+        "description": "Майстерний злодій Ассан Діоп використовує свій шарм і хитрість, щоб викрасти скарби та розкрити сімейні таємниці.",
+        "rating": 7.6,
+        "genre": "Crime, Drama, Mystery",
+        "actors": [
+            "Омар Сі",
+            "Люсі Лі"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/6/6e/Lupin_2021_poster.jpg"
+    },
+    {
+        "name": "Вовк з Уолл-стріт",
+        "description": "Історія підйому і падіння Джордана Белфорта, амбітного брокера, який занурився в світ багатства і корупції.",
+        "rating": 8.2,
+        "genre": "Crime, Drama",
+        "actors": [
+            "Леонардо ДіКапріо",
+            "Джона Хілл"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/1/10/Wolf_of_Wall_Street_poster.jpg"
+    },
+    {
+        "name": "Краще дзвоніть Солу",
+        "description": "Історія адвоката Джиммі МакГілла, який перетворюється на сумнозвісного Сола Гудмана.",
+        "rating": 8.7,
+        "genre": "Crime, Drama",
+        "actors": [
+            "Боб Оденкерк",
+            "Ріа Сігал"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/6/6f/Better_Call_Saul_title_card.png"
+    },
+    {
+        "name": "Шоу Трумена",
+        "description": "Чоловік дізнається, що його життя — це телевізійне шоу, яке транслюється в прямому ефірі для всього світу.",
+        "rating": 8.1,
+        "genre": "Comedy, Drama, Sci-Fi",
+        "actors": [
+            "Джим Керрі",
+            "Лора Лінні"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/Truman_Show-Poster.jpg"
+    },
+    {
+        "name": "Втеча з в'язниці",
+        "description": "Брат намагається врятувати невинного брата з в’язниці, плануючи складну втечу з найсуворішого ув’язнення.",
+        "rating": 8.3,
+        "genre": "Action, Crime, Drama",
+        "actors": [
+            "Вентворт Міллер",
+            "Домінік Перселл"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/e/e7/Prison_Break_season_1_DVD.jpg"
+    },
+    {
+        "name": "Берсерк",
+        "description": "Темна фентезі-історія про воїна Гатса, який бореться з долею, монстрами та зрадою.",
+        "rating": 8.5,
+        "genre": "Animation, Action, Drama",
+        "actors": [
+            "Кен'ічі Судзукі",
+            "Юка Іріе"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/f/fd/Berserk_1997_cover.jpg"
+    },
+    {
+        "name": "Містер Уайт",
+        "description": "Історія колишнього хіміка, який перетворюється на наркобарона, щоб забезпечити свою сім'ю.",
+        "rating": 9.5,
+        "genre": "Crime, Drama, Thriller",
+        "actors": [
+            "Браян Кренстон",
+            "Аарон Пол"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/6/61/Breaking_Bad_title_card.png"
+    },
+    {
+        "name": "Ти",
+        "description": "Історія молодого чоловіка, який одержимий жінкою і готовий піти на все заради її кохання.",
+        "rating": 7.7,
+        "genre": "Drama, Thriller",
+        "actors": [
+            "Пен Баджлі",
+            "Елізабет Лейл"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/0/0d/You_Season_1.jpg"
+    },
+    {
+        "name": "Баррі",
+        "description": "Колишній морський піхотинець стає найманим вбивцею, який намагається змінити життя, вступивши у театральну школу.",
+        "rating": 8.3,
+        "genre": "Comedy, Crime, Drama",
+        "actors": [
+            "Біллі Берк",
+            "Генрі Волкер"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/6/64/Barry_title_card.jpg"
+    },
+    {
+        "name": "Річер",
+        "description": "Колишній військовий поліціянт Джек Річер подорожує країною і допомагає розслідувати злочини.",
+        "rating": 7.0,
+        "genre": "Action, Crime, Drama",
+        "actors": [
+            "Том Круз",
+            "Віола Девіс"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/e/e5/Jack_Reacher_poster.jpg"
+    },
+    {
+        "name": "Зоряні війни:Помста ситхів",
+        "description": "Анкіні Скайвокер повільно піддається темній стороні Сили, стаючи Дартом Вейдером і спричиняючи падіння Республіки.",
+        "rating": 7.5,
+        "genre": "Action, Adventure, Fantasy",
+        "actors": [
+            "Хейден Крістенсен",
+            "Іен МакДіармід",
+            "Наталі Портман"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/3/32/Star_Wars_Episode_III_Revenge_of_the_Sith_poster.jpg"
+    },
+    {
+        "name": "Непереможний",
+        "description": "Марк Грейсон — підліток, який отримує надлюдські здібності від свого батька, супергероя Омнімена, але з часом відкриває темні таємниці сім’ї.",
+        "rating": 8.7,
+        "genre": "Animation, Action, Drama",
+        "actors": [
+            "Стівен Юен",
+            "Дж.К. Сіммонс",
+            "Сандра О"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/1/1a/Invincible_animated_series_poster.jpg"
+    },
+    {
+        "name": "Будинок, який побудував Джек",
+        "description": "Психопат і серійний вбивця розповідає про свої злочини, які він вважає мистецтвом, поглиблюючись у власні психологічні темні куточки.",
+        "rating": 7.5,
+        "genre": "Drama, Thriller, Horror",
+        "actors": [
+            "Матт Діллон",
+            "Бруно Ганц",
+            "Райлі Кіо"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/0/09/The_House_That_Jack_Built_poster.jpg"
+    },
+    {
+        "name": "Той хто біжить по лезу 2049",
+        "description": "Молодий офіцер поліції К  розслідує таємницю, яка може зруйнувати суспільство майбутнього, стикаючись із власною ідентичністю.",
+        "rating": 8.0,
+        "genre": "Sci-Fi, Thriller",
+        "actors": [
+            "Райан Гослінг",
+            "Гаррісон Форд",
+            "Джаред Лето"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Blade_Runner_2049_logo.jpg"
+    },
+    {
+        "name": "Драйв",
+        "description": "Тихий каскадер і водій на підробках потрапляє у небезпечний світ криміналу після спроби допомогти сусідці.",
+        "rating": 7.8,
+        "genre": "Crime, Drama, Thriller",
+        "actors": [
+            "Райан Гослінг",
+            "Кері Малліган",
+            "Браян Кренстон"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/1/12/Drive2011poster.jpg"
+    },
+    {
+        "name": "Чорнобиль",
+        "description": "Міні-серіал «Чорнобиль» розповість про техногенну катастрофу, одну з найстрашніших катастроф в історії, яка сталася 26 квітня 1986 року в місті Чорнобиль, Української РСР.",
+        "rating": 9.3,
+        "genre": "Drama,Historical",
+        "actors": [
+            "Джаред Гарріс",
+            "Стеллан Скарсгард",
+            "Емілі Вотсон",
+            "Джошуа Ліс"
+        ],
+        "poster": "https://uaserials.com/posters/1255.jpg"
+    }
+]
